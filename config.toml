@@ -6,7 +6,7 @@ enableGitInfo = true
 disableKinds = ["taxonomy", "term"]
 
 [params]
-description = "PhD student at UC Santa Barbara"
+description = "PhD Candidate at UC Santa Barbara"
 
 [markup]
   [markup.goldmark]
