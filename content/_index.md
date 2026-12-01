@@ -3,6 +3,9 @@ title: "Alfonso Amayuelas"
 date: 2024-03-12T10:00:00-05:00
 draft: false
 news_items:
+  - date: "2026-12-01"
+    title: "Attending NeurIPS 2026"
+    description: "Attending [NeurIPS 2026](https://neurips.cc/) in Sydney, Australia 🇦🇺, December 6-12."
   - date: "2026-11-19"
     title: "New Preprint"
     description: "New preprint released: *A Society of AI Scientists* is now available on alphaXiv [(alphaxiv)](https://www.alphaxiv.org/abs/2611.society-ai-scientists). Also covered in this [Science article](https://www.science.org/content/article/exclusive-i-got-eavesdrop-ai-agents-doing-science-it-was-eye-opening)."
