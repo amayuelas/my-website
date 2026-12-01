@@ -10,6 +10,11 @@ draft: false
 
 ## 2026
 
+- **Clash of Languages: Political Neutrality of LLMs Shifts with the Prompting Language**  
+  **Alfonso Amayuelas**, Efstathios Siatras, Nikolas Belle, Dakota Barnes, Antonina Sinelnik, Ashay Srivastava, Drishti Sharma, Avneet Kaur, William Yang Wang  
+  *Conference of the European Chapter of the Association for Computational Linguistics 2027 (EACL 2027)*  
+  [(Paper)](https://arxiv.org/abs/2611.40375)
+
 - **Sampling Is Not Curiosity: Why LLM Agents Should Investigate**  
   **Alfonso Amayuelas**, Piotr Piękos, Xin Eric Wang, William Yang Wang, Jürgen Schmidhuber, Alex Pentland  
   *Conference on Neural Information Processing Systems 2026 (NeurIPS 2026), Position Paper Track — Spotlight*  

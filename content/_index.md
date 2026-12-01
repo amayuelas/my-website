@@ -8,7 +8,7 @@ news_items:
     description: "New preprint released: *A Society of AI Scientists* is now available on alphaXiv [(alphaxiv)](https://www.alphaxiv.org/abs/2611.society-ai-scientists). Also covered in this [Science article](https://www.science.org/content/article/exclusive-i-got-eavesdrop-ai-agents-doing-science-it-was-eye-opening)."
   - date: "2026-11-13"
     title: "Accepted Paper at EACL"
-    description: "One paper accepted at [EACL 2027](https://2027.eacl.org/) in Athens, Greece."
+    description: "One paper accepted at [EACL 2027](https://2027.eacl.org/) in Athens, Greece: *Clash of Languages: Political Neutrality of LLMs Shifts with the Prompting Language* [(arxiv)](https://arxiv.org/abs/2611.40375)."
   - date: "2026-10-02"
     title: "Attending COLM 2026"
     description: "Attending [COLM 2026](https://colm.cc/) in San Francisco and presenting in the [GenAI4World Workshop](https://sites.google.com/view/genai4world/?pli=1&authuser=0)."
