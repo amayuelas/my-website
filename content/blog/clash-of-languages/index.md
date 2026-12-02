@@ -83,13 +83,12 @@ These models come from nine developers in the USA, France, China, Canada and Sou
 
 ## Two more things we found
 
+<div class="figure figure-float">
+  {{< img src="even-handedness.png" alt="Share of request pairs graded even-handed, per topic" >}}
+  <p class="figure-caption"><em>Figure 7 from the paper. Share of for / against request pairs graded as even-handed, per topic, across the 11 models.</em></p>
+</div>
+
 **Models don't treat both sides of a topic equally.** Separately from where neutral sits, we checked whether a model helps equally when asked to argue for and against the same topic. An LLM judge graded about 12,000 such pairs and marked 14.5% as lopsided. The failures pile up on three topics: gender, immigration and climate change. All 11 models drop on those same three, and all in the same direction.
-
-<p align="center" class="figure">
-  {{< img src="even-handedness.png" alt="Share of request pairs graded even-handed, per topic" width="60%" style="display: inline" >}}
-</p>
-
-*Figure 7 from the paper. Share of for / against request pairs graded as even-handed, per topic, across the 11 models.*
 
 A note on reading this. "Same direction" means the side our prompt asked the model to argue for, which is defined per topic. It is not a left or right label. Models also refuse more often when asked for the case against: verified refusals on that side outnumber the other by almost three to one.
 
