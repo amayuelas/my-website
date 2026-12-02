@@ -538,6 +538,18 @@ table {
     background-color: transparent !important;
 }
 
+/* Keep code blocks at one size at every width (the mobile blog typography
+   below enlarges post text, but should not enlarge code). */
+.blog-post .highlight {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.blog-post .highlight pre,
+.blog-post .highlight code {
+    font-size: inherit;
+}
+
 blockquote {
     color: #666;
     padding: 5px 0 5px 24px;
@@ -644,7 +656,7 @@ blockquote {
 @media (max-width: 768px) {
     [data-layout="single-blog"] .blog-post,
     [data-layout="single-blog"] .blog-post p,
-    [data-layout="single-blog"] .blog-post div {
+    [data-layout="single-blog"] .blog-post div:not(.highlight) {
         text-align: left;
         font-size: 17px;
         line-height: 1.7;
