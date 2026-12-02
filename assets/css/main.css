@@ -844,3 +844,16 @@ th {
         border-top: 1px solid rgba(var(--text-color-rgb), 0.2) !important;
     }
 }
+
+/* Figures with baked-in light backgrounds (plots, diagrams): opt in with
+   <p class="figure">. In dark mode, frame them as a soft light card and
+   dim slightly so they don't glare against the dark page. */
+.blog-post .figure img {
+    border-radius: 6px;
+}
+
+[data-bs-theme="dark"] .blog-post .figure img {
+    background-color: #f4f4f4;
+    padding: 10px;
+    filter: brightness(0.9);
+}
