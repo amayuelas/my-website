@@ -844,3 +844,43 @@ th {
         border-top: 1px solid rgba(var(--text-color-rgb), 0.2) !important;
     }
 }
+
+/* Figures with baked-in light backgrounds (plots, diagrams): opt in with
+   <p class="figure">. In dark mode, frame them as a soft light card and
+   dim slightly so they don't glare against the dark page. */
+.blog-post .figure img {
+    border-radius: 6px;
+}
+
+[data-bs-theme="dark"] .blog-post .figure img {
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+    padding: 10px;
+    filter: brightness(0.9);
+}
+
+/* Small figures that text wraps around: <div class="figure figure-float">. */
+.blog-post .figure-float {
+    float: right;
+    width: 45%;
+    margin: 0.3rem 0 1rem 1.5rem;
+}
+
+.blog-post .figure-float .figure-caption {
+    font-size: 0.85em;
+    margin-top: 0.5rem;
+    text-align: left;
+}
+
+/* Section headings start below any floated figure. */
+.blog-post h2 {
+    clear: both;
+}
+
+@media (max-width: 600px) {
+    .blog-post .figure-float {
+        float: none;
+        width: 100%;
+        margin: 1rem 0;
+    }
+}
