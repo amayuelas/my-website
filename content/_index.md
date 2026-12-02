@@ -3,6 +3,9 @@ title: "Alfonso Amayuelas"
 date: 2024-03-12T10:00:00-05:00
 draft: false
 news_items:
+  - date: "2026-12-02"
+    title: "New Blog Post"
+    description: "New [blog post](/blog/clash-of-languages/) on *Clash of Languages*: an LLM's idea of neutral depends on the language you ask in. The paper received the Bronze Award at Cohere's Aya Competition."
   - date: "2026-12-01"
     title: "Attending NeurIPS 2026"
     description: "Attending [NeurIPS 2026](https://neurips.cc/) in Sydney, Australia 🇦🇺, December 6-12."
