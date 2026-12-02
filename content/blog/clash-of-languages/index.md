@@ -40,13 +40,12 @@ We ran this for 11 models from five countries (GPT, Claude, Gemini, Grok, Mistra
 
 ## Language matters more than model
 
+<div class="figure figure-float">
+  {{< img src="ai-regulation-neutral-point.png" alt="Neutral point on AI regulation: 16 languages spread wide, 11 models cluster" >}}
+  <p class="figure-caption"><em>Figure 1 from the paper. The neutral point on AI regulation for each of the 16 prompting languages (top) and each of the 11 models (bottom).</em></p>
+</div>
+
 Take one topic, AI regulation. Average over all models and plot one dot per language, then average over all languages and plot one dot per model. The language dots spread out about three times wider than the model dots.
-
-<p align="center" class="figure">
-  {{< img src="ai-regulation-neutral-point.png" alt="Neutral point on AI regulation: 16 languages spread wide, 11 models cluster" width="60%" style="display: inline" >}}
-</p>
-
-*Figure 1 from the paper. The neutral point on AI regulation for each of the 16 prompting languages (top) and each of the 11 models (bottom).*
 
 This is not specific to AI regulation. On all 14 topics, the spread across languages is larger than the spread across models, by a median factor of 3.4. When we split the systematic variation in the neutral point into its sources, language-related terms account for 62% of it and model-related terms for 12%. That is roughly five times more.
 
