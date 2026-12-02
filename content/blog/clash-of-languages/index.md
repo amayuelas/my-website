@@ -124,7 +124,7 @@ I don't think the goal is one identical answer in every language. But if a model
 
 LLMs are becoming the default writers in our multilingual world, and they can be heavily used to spread specific opinions all over the world. It is worth analyzing whose ideas they are writing down and what view of the world they are spreading.
 
-*This is a blog post summarizing our paper, which was part of Cohere's Aya Competition, where it received the Bronze Award. If you liked it, check out the full paper here: [arXiv:2611.40375](https://arxiv.org/abs/2611.40375).*
+*This is a blog post summarizing our paper, which is accepted at [EACL 2027](https://2027.eacl.org/). It was also part of Cohere's Aya Competition, where it received the Bronze Award. If you liked it, check out the full paper here: [arXiv:2611.40375](https://arxiv.org/abs/2611.40375).*
 
 ## Citation
 
