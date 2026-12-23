@@ -3,6 +3,9 @@ title: "Alfonso Amayuelas"
 date: 2024-03-12T10:00:00-05:00
 draft: false
 news_items:
+  - date: "2026-12-23"
+    title: "Accepted Paper at ICLR"
+    description: "One paper accepted at [ICLR 2027](https://iclr.cc/) in San Francisco, California. See you there!"
   - date: "2026-12-02"
     title: "New Blog Post"
     description: "New [blog post](/blog/clash-of-languages/) on *Clash of Languages*: an LLM's idea of neutral depends on the language you ask in. The paper is accepted at [EACL 2027](https://2027.eacl.org/) and received the Bronze Award at Cohere's Aya Competition."
