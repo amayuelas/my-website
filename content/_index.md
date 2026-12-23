@@ -4,7 +4,7 @@ date: 2024-03-12T10:00:00-05:00
 draft: false
 news_items:
   - date: "2026-12-23"
-    title: "Accepted Paper at ICLR"
+    title: "1 paper accepted to ICLR 2027"
     description: "One paper accepted at [ICLR 2027](https://iclr.cc/) in San Francisco, California. See you there!"
   - date: "2026-12-02"
     title: "New Blog Post"
